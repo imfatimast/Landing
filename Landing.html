@@ -3,37 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-	<link rel="stylesheet" href="file:///E|/html/index css">
   <title>لندینگ پیج مهارت‌سنجی</title>
+ 
+	<link rel="stylesheet" href="./index.css">
+	
 </head>
 <body>
 
-  <!-- منو -->
   <nav>
     <div>مهارت‌سنجی</div>
     <ul>
-      <li>خانه</li>
-      <li>درباره ما</li>
-      <li>خدمات</li>
-      <li>تماس</li>
+      <li><a href="#header" style="color:white; text-decoration:none;">خانه</a></li>
+      <li><a href="#intro" style="color:white; text-decoration:none;">درباره ما</a></li>
+      <li><a href="#cards" style="color:white; text-decoration:none;">خدمات</a></li>
+      <li><a href="#contact" style="color:white; text-decoration:none;">تماس</a></li>
     </ul>
   </nav>
 
-  <!-- هدر -->
-  <header>
+ 
+  <header id="header">
     <h1>مهارت‌سنجی HTML و CSS با پروژه و آزمون‌های عملی</h1>
   </header>
 
-  <!-- معرفی -->
-  <section class="intro">
+  
+  <section class="intro" id="intro">
     <h2>آماده‌ای مهارتتو بسنجی؟</h2>
     <p>با آزمون‌های آنلاین ما می‌تونی دانش خودتو در HTML و CSS محک بزنی، پروژه انجام بدی و نقاط قوت و ضعف‌تو کشف کنی!</p>
   </section>
-
-  <!-- کارت‌ها -->
-  <section class="cards">
+	
+  <section class="cards" id="cards">
     <div class="cards-container">
-		<div class="card">
+      <div class="card">
         <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
         <h3>HTML</h3>
         <p>ساختاردهی صفحات وب با آزمون‌های پایه و پیشرفته</p>
@@ -51,7 +51,6 @@
     </div>
   </section>
 
-  <!-- جدول -->
   <section class="info-table">
     <h2>جدول آزمون‌ها</h2>
     <table>
@@ -78,8 +77,7 @@
     </table>
   </section>
 
-  <!-- فرم -->
-  <section class="contact">
+  <section class="contact" id="contact">
     <h2>ثبت‌نام در آزمون</h2>
     <form>
       <label for="name">نام کامل</label>
@@ -95,7 +93,6 @@
     </form>
   </section>
 
-  <!-- فوتر -->
   <footer>
     <div class="social">
       <a href="#">اینستاگرام</a>
